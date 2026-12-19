@@ -1,0 +1,27 @@
+StudyMate for Windows
+
+1. Extract the entire ZIP to a writable folder. Open the StudyMate folder.
+2. Install Python 3.12 if needed. Get it from https://www.python.org/downloads/windows/
+3. Double-click Start_StudyMate.bat. For PyCharm, use File > Open, select
+   the StudyMate folder, choose a Python 3.12 interpreter and run main.py.
+4. Keep the console open. First launch installs dependencies if needed.
+   If your browser does not open, click the local URL printed in the console.
+5. On Home, upload a study resource (PDF, TXT or MD) or paste your notes.
+   Choose Summarize or Create quiz. Both options use the same resource.
+   To replace an uploaded file, click Remove, then choose a new one.
+   You can also skip the upload and use Explore a topic without an API key.
+   To use your notes or optional live search, open Settings and enter your
+   Google AI Studio API key. Press Enter to apply it. API usage can cost money.
+6. Use Progress to reopen your work. Press Ctrl+C in the console or click
+   Stop in PyCharm when finished.
+
+Course demonstration
+Open docs/course-guide.md for a map of the ten steps in the PDF.
+Run python -m tools.verify in the prepared project environment to test the app
+and the developer workflow without a key. With the automatic Windows environment,
+run .\.venv-study\Scripts\python.exe -m tools.verify from the project folder.
+Claude Code is used separately for development. Gemini powers the study features.
+
+Upgrading
+Extract to a fresh folder. See README.md before moving your old work/state.json.
+Keep the three new work/*.md files. They belong to the project team.
